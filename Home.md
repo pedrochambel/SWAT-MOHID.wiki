@@ -35,9 +35,9 @@ The inclusion of output result files in HDF5 format is currently under developme
 =Coupling SWAT and [[Mohid River Network|MRN]]=
 ==Why couple SWAT and MRN==
 Common problems for the application of basin models in the temporary catchments are related to: 
-#Periods without runoff (which results in numerical problems for most models) 
-#Extreme first flush effects with the beginning of the rain period (sub-hourly time steps required in simulations) 
-#Quality of the water (sediments, solutes) is frequently poor described in the models and highly variable in time. 
+* Periods without runoff (which results in numerical problems for most models) 
+* Extreme first flush effects with the beginning of the rain period (sub-hourly time steps required in simulations) 
+* Quality of the water (sediments, solutes) is frequently poor described in the models and highly variable in time. 
 In order to respond to such demands a physical based model, the TempQsim STREAM model, was developed (Galvão et al., 2005). This model is currently maintained by MOHID group under the name [[Mohid River Network|MRN]]. 
 
 ==What is [[Mohid River Network|MRN]] ==
@@ -96,17 +96,11 @@ Vizualize output files from folder '''..\scenarios\default\res'''  using Mohid T
 
 =References=
 
-Demissie, G (2010) Integrated Sediment Transport Modeling Using SWAT-MOHID Models in Lake Tana Subbasin, Upper Blue Nile, Ethiopia. MSc UNESCO-IHE. April 2010. [abstract] ([http://www.unesco-ihe.org/About/Academic-departments/Hydroinformatics-and-Knowledge-Management/Master-Programme/Msc-Abstracts/MSc-research-topics-2010/Integrated-Sediment-Transport-Modeling-Using-SWAT-MOHID-Models-in-Lake-Tana-Subbasin-Upper-Blue-Nile-Ethiopia])
+Demissie, G (2010) Integrated Sediment Transport Modeling Using SWAT-MOHID Models in Lake Tana Subbasin, Upper Blue Nile, Ethiopia. MSc UNESCO-IHE. April 2010. [abstract](http://www.unesco-ihe.org/About/Academic-departments/Hydroinformatics-and-Knowledge-Management/Master-Programme/Msc-Abstracts/MSc-research-topics-2010/Integrated-Sediment-Transport-Modeling-Using-SWAT-MOHID-Models-in-Lake-Tana-Subbasin-Upper-Blue-Nile-Ethiopia)
 
-Chambel-Leitão P., F. Braunschweig, L. Fernandes, R. Neves, P. Galvão. (2007) Integration of MOHID model and tools with SWAT model, submitted to the Proceedings of the, 4th International SWAT Conference, July 2-6 2007. ([http://www.google.pt/url?sa=t&source=web&cd=1&ved=0CBcQFjAA&url=http%3A%2F%2Fmaretec.mohid.com%2Fpublicdata%2Fproducts%2Fconferencepapers%2F2007%2520swat-mohid.pdf&ei=UKUkTYjlF4es8gOQvr2TAw&usg=AFQjCNEkNVCYMNJsJ_MO9GHiOMxbcKIyLQ])
+Chambel-Leitão P., F. Braunschweig, L. Fernandes, R. Neves, P. Galvão. (2007) Integration of MOHID model and tools with SWAT model, submitted to the Proceedings of the, 4th International SWAT Conference, July 2-6 2007. [link](http://www.google.pt/url?sa=t&source=web&cd=1&ved=0CBcQFjAA&url=http%3A%2F%2Fmaretec.mohid.com%2Fpublicdata%2Fproducts%2Fconferencepapers%2F2007%2520swat-mohid.pdf&ei=UKUkTYjlF4es8gOQvr2TAw&usg=AFQjCNEkNVCYMNJsJ_MO9GHiOMxbcKIyLQ)
 
-Obermann, M (2007). Nutrient dynamics in temporary waters of Mediterranean catchments. PhD thesis. University of Hannover. March  2007. ([http://www.google.pt/url?sa=t&source=web&cd=1&ved=0CBwQFjAA&url=http%3A%2F%2Fwww.mohid.com%2FPublicData%2Fproducts%2FThesis%2FPhDMatthias%2520Obermann.pdf&ei=x6UkTdvFG4e48gPagKGyAg&usg=AFQjCNH20e3_Jjsz7HbZYx0YIsKpdtGQ_w])
+Obermann, M (2007). Nutrient dynamics in temporary waters of Mediterranean catchments. PhD thesis. University of Hannover. March  2007. [link](http://www.google.pt/url?sa=t&source=web&cd=1&ved=0CBwQFjAA&url=http%3A%2F%2Fwww.mohid.com%2FPublicData%2Fproducts%2FThesis%2FPhDMatthias%2520Obermann.pdf&ei=x6UkTdvFG4e48gPagKGyAg&usg=AFQjCNH20e3_Jjsz7HbZYx0YIsKpdtGQ_w)
 
-Chambel-Leitao P, Braunschweig F, Obermann M, Trancoso R, Galvao P, Lo Porto, A (2006). Coupling SWAT and TempQsim Mohid River Network. Geophysical Research Abstracts, EGU Meeting, Wien 25-29 April (Austria). ([http://meetings.copernicus.org/www.cosis.net/abstracts/EGU06/10104/EGU06-J-10104-1.pdf])
+Chambel-Leitao P, Braunschweig F, Obermann M, Trancoso R, Galvao P, Lo Porto, A (2006). Coupling SWAT and TempQsim Mohid River Network. Geophysical Research Abstracts, EGU Meeting, Wien 25-29 April (Austria). [link](http://meetings.copernicus.org/www.cosis.net/abstracts/EGU06/10104/EGU06-J-10104-1.pdf)
 
-=See Also=
-*[[Install_SWAT_interface|How to Install SWAT]]
-
-*[[Run_SWAT_Model|How to Run SWAT]]
-
-[[Category:SWAT]]
