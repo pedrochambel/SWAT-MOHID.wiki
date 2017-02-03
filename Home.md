@@ -1,11 +1,10 @@
-Two modified versions of the [http://swatmodel.tamu.edu/ SWAT model] were developed, based on the three SWAT releases (SWAT2000, SWAT2005 and SWAT 2012). You can download the package with all the MOHID SWAT releases [http://maretec.mohid.com/PublicData/products/Software/SWAT%20Package%20V3.rar HERE]. The functionalities described herein are equal in both versions. So we refer to this modified versions as SWAT-MOHID. This executable has to main functions: i)To help explore SWAT outputs; ii) To Couple SWAT and [[Mohid River Network|MRN]].
-You can get the source code from MOHID download area in [http://www.mohid.com www.mohid.com]. 
+Three modified versions of the [http://swatmodel.tamu.edu/ SWAT model] were developed, based on the three SWAT releases (SWAT2000, SWAT2005 and SWAT 2012). You can download the package with all the MOHID SWAT releases [http://maretec.mohid.com/PublicData/products/Software/SWAT%20Package%20V3.rar HERE]. The functionalities described herein are equal in all versions. So we refer to this modified versions as SWAT-MOHID. This executable has to main functions: i)To help explore SWAT outputs; ii) To Couple SWAT and [[Mohid River Network|MRN]].
 SWAT-MOHID uses the following MOHID modules:
-* [[Module Time]]
-* [[Module TimeSerie]]
-* [[Module EnterData]]
-* [[Module HDF5]]
-* [[Module GlobalData]]
+* Module Time
+* Module TimeSerie
+* Module EnterData
+* Module HDF5
+* Module GlobalData
 
 =SWAT Mohid outputs=
 This modified version mainly produce new outputs of SWAT in MOHID format. The aim of these developments is not to replace the use of SWAT graphical user interfaces for input or output, but to complement it. This also means that the developed outputs do not include all the SWAT variables but instead, they were developed on a need basis either for easier exploring, results analysis, model coupling, etc. This development benefits from many current developments and improvements of MOHID tools made by its users and will continue to benefit in the future.
