@@ -1,4 +1,4 @@
-Three modified versions of the [SWAT model](http://swatmodel.tamu.edu/) were developed, based on the three SWAT releases (SWAT2000, SWAT2005 and SWAT 2012). You can download the package with all the MOHID SWAT releases [HERE](http://maretec.mohid.com/PublicData/products/Software/SWAT%20Package%20V3.rar). The functionalities described herein are equal in all versions. So we refer to this modified versions as SWAT-MOHID. This executable has to main functions: i)To help explore SWAT outputs; ii) To Couple SWAT and Mohid River Network|MRN.
+Three modified versions of the [SWAT model](http://swatmodel.tamu.edu/) were developed, based on the three SWAT releases (SWAT2000, SWAT2005 and SWAT 2012). You can ask Pedro Chambel Leitão the package with all the MOHID SWAT releases (SWAT Package V3.rar). The functionalities described herein are equal in all versions. So we refer to this modified versions as SWAT-MOHID. This executable has to main functions: i)To help explore SWAT outputs; ii) To Couple SWAT and Mohid River Network|MRN.
 SWAT-MOHID uses the following MOHID modules:
 * Module Time
 * Module TimeSerie
